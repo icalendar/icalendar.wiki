@@ -12,3 +12,5 @@ event.dtstart = Icalendar::Values::Date.new(Date.new(year, month, day))
 ```
 
 Similarly, there is a `Icalendar::Values::Time` class if you want just the time and not the date in a property that otherwise would get a full `DATETIME`
+
+To conform with the [iCalendar RFC](https://tools.ietf.org/html/rfc5545) the `dtend` value must be later than the `dtstart` value.
